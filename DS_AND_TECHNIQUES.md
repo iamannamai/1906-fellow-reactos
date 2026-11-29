@@ -24,8 +24,8 @@
 ## Binary Tree Traversal
 
 - in-order (left, current, right) - ascending order
-- post-order (current, left, right) - visits root first
-- pre-order (left, right, current) - root is always last
+- pre-order (current, left, right) - visits root first
+- post-order (left, right, current) - root is always last
 
 ## Binary Heaps (Min)
 
